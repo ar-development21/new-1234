@@ -50,21 +50,21 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBOPeSmfNrB-Qva7FEe-qwuq3ZoH4gLc2k',
-    appId: '1:748162113000:android:b93ba21b082a12fd92185d',
+    apiKey: '',
+    appId: '',
     messagingSenderId: '748162113000',
     projectId: 'notesmedia-app',
     storageBucket: 'notesmedia-app.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCqQl1pA-qblNvzKBLvUwciH7lba_4SV3I',
-    appId: '1:748162113000:ios:613d336bf028bfc992185d',
+    apiKey: '',
+    appId: '',
     messagingSenderId: '748162113000',
     projectId: 'notesmedia-app',
     storageBucket: 'notesmedia-app.firebasestorage.app',
-    androidClientId: '748162113000-07ff1it71vrahl450e112dp8km24ritm.apps.googleusercontent.com',
-    iosClientId: '748162113000-id7a3qvijsp7mtho3d5eaif2100o41h4.apps.googleusercontent.com',
-    iosBundleId: 'com.example.untitled2',
+    androidClientId: '',
+    iosClientId: '',
+    iosBundleId: '',
   );
 }
